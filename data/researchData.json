@@ -1,0 +1,181 @@
+{
+  "categories": [
+    {
+      "id": "space-biology",
+      "name": "Space Biology",
+      "icon": "🌱"
+    },
+    {
+      "id": "space-microbiology",
+      "name": "Space Microbiology",
+      "icon": "🔬"
+    },
+    {
+      "id": "space-medicine",
+      "name": "Space Medicine",
+      "icon": "💊"
+    },
+    {
+      "id": "plant-biology",
+      "name": "Plant Biology",
+      "icon": "🌿"
+    },
+    {
+      "id": "radiation-effects",
+      "name": "Radiation Effects",
+      "icon": "☢️"
+    },
+    {
+      "id": "microgravity-effects",
+      "name": "Microgravity Effects",
+      "icon": "🌌"
+    },
+    {
+      "id": "iss-research",
+      "name": "ISS Research",
+      "icon": "🛰️"
+    },
+    {
+      "id": "omics-in-space",
+      "name": "Omics in Space",
+      "icon": "🧬"
+    },
+    {
+      "id": "bone-muscle",
+      "name": "Bone & Muscle",
+      "icon": "💪"
+    },
+    {
+      "id": "space-physiology",
+      "name": "Space Physiology",
+      "icon": "🧑‍🚀"
+    },
+    {
+      "id": "astrobiology",
+      "name": "Astrobiology",
+      "icon": "👽"
+    },
+    {
+      "id": "space-technology",
+      "name": "Space Technology",
+      "icon": "🛸"
+    },
+    {
+      "id": "others",
+      "name": "Others",
+      "icon": "📚"
+    }
+  ],
+  "researchItems": [
+    {
+      "id": "1",
+      "title": "Effects of Microgravity on Plant Growth",
+      "category": "space-biology",
+      "objective": "Study the effects of microgravity on seed germination and plant growth in space.",
+      "methodology": "Experiments were conducted on the International Space Station using the Advanced Plant Habitat. Seeds of Arabidopsis thaliana were grown in a controlled environment with regulated temperature, humidity, and CO2 levels. The experiment lasted for 30 days with daily monitoring.",
+      "results": "Results showed a 30% decrease in growth rate compared to ground control. Changes in root and shoot growth patterns were observed, with plants showing random growth orientation instead of gravitropism.",
+      "conclusions": "Gravity plays a crucial role in plant growth and development. The absence of gravity negatively affects growth rate and may impact productivity in future space agriculture systems.",
+      "relationships": "These findings align with previous studies on gravity's effects on living organisms and add new data about plant responses to space environments over medium-term exposure.",
+      "insights": "These results could be significant for long-duration space missions, potentially helping develop more efficient agricultural systems in space. The findings also indicate the need for further research on microgravity's effects on the complete plant life cycle."
+    },
+    {
+      "id": "2",
+      "title": "Bone Density Loss in Microgravity",
+      "category": "bone-muscle",
+      "objective": "Investigate the rate of bone density loss in astronauts during long-duration space missions.",
+      "methodology": "Longitudinal study of 30 astronauts during 6-month missions on the ISS, using DEXA scans before, during, and after missions.",
+      "results": "Average bone density loss of 1-2% per month in weight-bearing bones. Most significant loss observed in the lumbar spine and pelvis.",
+      "conclusions": "Current exercise countermeasures are insufficient to prevent bone density loss in microgravity.",
+      "relationships": "Correlates with previous studies on bed rest and microgravity effects on bone health.",
+      "insights": "Suggests need for improved countermeasures or pharmacological interventions for Mars missions."
+    },
+    {
+      "id": "3",
+      "title": "Microbial Behavior in Space",
+      "category": "space-microbiology",
+      "objective": "Examine how microgravity affects bacterial growth and antibiotic resistance.",
+      "methodology": "Comparative study of bacterial cultures grown in space and on Earth, with exposure to various antibiotics.",
+      "results": "Increased bacterial resistance to antibiotics observed in microgravity conditions.",
+      "conclusions": "Microgravity may accelerate the development of antibiotic resistance in bacteria.",
+      "relationships": "Builds on previous research about microbial behavior in closed environments.",
+      "insights": "Important implications for astronaut health during long-duration spaceflight."
+    },
+    {
+      "id": "4",
+      "title": "Radiation Shielding Materials",
+      "category": "radiation-effects",
+      "objective": "Test effectiveness of various materials in blocking cosmic radiation.",
+      "methodology": "Exposure of different materials to simulated cosmic radiation and measurement of particle penetration.",
+      "results": "Polyethylene showed the best radiation shielding properties per unit mass.",
+      "conclusions": "Potential for developing lighter, more effective radiation shielding for spacecraft.",
+      "relationships": "Supports previous findings about hydrogen-rich materials for radiation protection.",
+      "insights": "Could lead to improved spacecraft design for deep space missions."
+    },
+    {
+      "id": "5",
+      "title": "Plant Growth in Lunar Regolith",
+      "category": "plant-biology",
+      "objective": "Assess the viability of growing food crops in simulated lunar soil.",
+      "methodology": "Growth trials of various crops in simulated lunar regolith with different nutrient amendments.",
+      "results": "Some crops showed promising growth with proper nutrient supplementation.",
+      "conclusions": "Lunar agriculture may be feasible with soil amendments and careful crop selection.",
+      "relationships": "Expands on previous research about extraterrestrial agriculture.",
+      "insights": "Important for sustainable food production in future lunar bases."
+    },
+    {
+      "id": "6",
+      "title": "Cognitive Performance in Space",
+      "category": "space-physiology",
+      "objective": "Evaluate changes in cognitive function during long-duration spaceflight.",
+      "methodology": "Longitudinal cognitive testing of astronauts before, during, and after space missions.",
+      "results": "Mild but measurable declines in certain cognitive functions observed.",
+      "conclusions": "Microgravity and space environment may affect cognitive performance.",
+      "relationships": "Correlates with research on isolation and confinement effects.",
+      "insights": "Suggests need for cognitive countermeasures on long-duration missions."
+    },
+    {
+      "id": "7",
+      "title": "3D Bioprinting in Microgravity",
+      "category": "space-technology",
+      "objective": "Test the feasibility of 3D bioprinting human tissue in space.",
+      "methodology": "Bioprinting experiments conducted aboard the ISS using different bioinks and cell types.",
+      "results": "Improved tissue formation observed in microgravity compared to Earth controls.",
+      "conclusions": "Microgravity may enable better 3D tissue engineering outcomes.",
+      "relationships": "Builds on previous microgravity tissue engineering research.",
+      "insights": "Potential for producing transplantable tissues during long-duration missions."
+    },
+    {
+      "id": "8",
+      "title": "Microbial Contamination in Spacecraft",
+      "category": "space-microbiology",
+      "objective": "Characterize microbial communities in the ISS environment.",
+      "methodology": "Comprehensive sampling and genomic analysis of surface and air microbes.",
+      "results": "Identified diverse microbial communities with potential human health implications.",
+      "conclusions": "Need for improved microbial monitoring and control measures.",
+      "relationships": "Expands catalog of spaceflight-associated microorganisms.",
+      "insights": "Important for crew health and spacecraft design."
+    },
+    {
+      "id": "9",
+      "title": "Exercise Countermeasures for Mars Missions",
+      "category": "bone-muscle",
+      "objective": "Develop effective exercise protocols for maintaining muscle and bone health during Mars missions.",
+      "methodology": "Controlled study comparing different exercise regimens in analog environments.",
+      "results": "High-intensity resistance training showed best results for muscle maintenance.",
+      "conclusions": "Current ISS exercise protocols may need modification for Mars missions.",
+      "relationships": "Builds on existing knowledge of microgravity effects on the musculoskeletal system.",
+      "insights": "Critical for planning crew health maintenance on long-duration missions."
+    },
+    {
+      "id": "10",
+      "title": "Radiation Effects on Electronics",
+      "category": "radiation-effects",
+      "objective": "Assess the impact of space radiation on spacecraft electronics.",
+      "methodology": "Exposure of electronic components to radiation levels simulating deep space conditions.",
+      "results": "Identified vulnerabilities in certain commercial off-the-shelf components.",
+      "conclusions": "Need for radiation-hardened electronics in critical systems.",
+      "relationships": "Contributes to spacecraft reliability research.",
+      "insights": "Important for mission planning and spacecraft design."
+    }
+  ]
+}
